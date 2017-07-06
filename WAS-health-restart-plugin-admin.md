@@ -51,7 +51,7 @@ o	/v/global/user/u/ud/uddvij/Apache_WebserverPlugin_WAS7
 o	tar -zxvf xyzL.tar.gz -C /var/BPM/Plugins
 3.	Once extracted go to
 o	cd /var/BPM/Plugins/
-4.	Create an empty file in the /opt/IBM/BPM751/Apache/servers/bwf/conf & as well on /opt/IBM/BPM/Apache/servers/bwfpeweb/conf
+4.	Create an empty file in the /opt/IBM/BPM/Apache/servers/bwf/conf & as well on /opt/IBM/BPM/Apache/servers/bwfpeweb/conf
 o	echo > wasplugin.conf
 o	or Directly
 o	$ echo > /opt/IBM/BPM/Apache/servers/bwf/conf/wasplugin.conf
@@ -98,12 +98,12 @@ o	                  /Location
 o	Include conf/wasplugin.conf
 18.	Next perform stop and start commands and test the url.
 o	module load webinfra/kuula/3.6
-19.	Go to cd /opt/IBM/BPM751/WebSphere/Plugins/config/bwfe03
-o	/opt/IBM/BPM751/WebSphere/PluginsWeb/config/bwfb03
+19.	Go to cd /opt/IBM/BPM/WebSphere/Plugins/config/bwfe
+o	/opt/IBM/BPM/WebSphere/PluginsWeb/config/bwfb
 o	we should see plugin key files there.
 20.	Go to
-o	/opt/IBM/BPM/WebSphere/PluginsWeb/logs/bwfb03&
-o	/opt/IBM/BPM/WebSphere/Plugins/logs/bwfe03
+o	/opt/IBM/BPM/WebSphere/PluginsWb/logs/bwfb&
+o	/opt/IBM/BPM/WebSphere/Plugins/logs/bwfe
 o	browse through http_plugin.log.
 21.	COMPLETED & CONFIGURED on UNIX.
 3.5 ADMIN CONSOLE CONFIGURATION
@@ -121,12 +121,12 @@ This Plugin Configuration can be done mannually using admin console or just run 
 11.	Click Finish
 12.	Save Change
 13.	Select New Server and choose web server, click Next
-14.	Enter Server Name=bwfpeservice03 (add respectively)
+14.	Enter Server Name=bwfpe03 (add respectively)
 15.	And select web server type Apache Web Server
 16.	Click Next
 17.	Click Next
 18.	Enter Port 10443
-19.	Enter location : /opt/IBM/BPM751/WebSphere/Plugins
+19.	Enter location : /opt/IBM/BPM/WebSphere/Plugins
 20.	Click Next
 21.	Click finish
 22.	Click Save change
