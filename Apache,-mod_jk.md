@@ -7,4 +7,6 @@ log file would be mod_jk.log
 httpd -version
 you can try httpd -l as well to check version.
 
+* Run apachectl help to see a list of the things it can do.
+
 ```
