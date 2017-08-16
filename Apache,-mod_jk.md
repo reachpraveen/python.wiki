@@ -5,5 +5,6 @@ log file would be mod_jk.log
 
 * to find apache version use the below command
 httpd -version
+you can try httpd -l as well to check version.
 
 ```
