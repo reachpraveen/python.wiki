@@ -6,7 +6,7 @@
      3.    Tomcat is not as robust as Apache.
      4.    Tomcat may not address many sites' need for functionality found only in Apache modules (e.g. Perl, PHP, etc.). 
 5. Apache at front end would be more security for Tomcat.
-
+==========================================================================================================================
 
 Difference between WebSphere vs JBoss
 
@@ -26,6 +26,10 @@ QUOTE: “Prolifics first compared JBoss EAP 6 and WAS ND 8.5 for feature differ
 
 . . .
  The conclusion reached in this study is that in most environments, while acquisition costs for JBoss EAP are lower, IBM WAS ND provides lower overall TCO due to its advantages in stability, high availability, manageability, documentation and performance. We also identified scenarios where long-standing defects in JBoss that still carry into EAP 6 would absolutely preclude its use when coordination of updates between multiple data sources is required.” END QUOTE
+=========================================================================================================================
+WebSphere plugin log file : http_plugin.log ( ath : /opt/IBM/HTTPServers/Plugins/logs/webserver1 )
+
+==========================================================================================================================
 
 
 ```
